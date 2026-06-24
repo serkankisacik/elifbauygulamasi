@@ -735,7 +735,7 @@ class _BitisikDetayState extends State<BitisikDetay> {
   }
 
   void getMusicc() async {
-    final pickedFile = await FilePicker.pickFiles(
+    final pickedFile = await FilePicker.platform.pickFiles(
       type: FileType.audio,
       allowMultiple: false,
     );
@@ -745,7 +745,7 @@ class _BitisikDetayState extends State<BitisikDetay> {
   }
 
   void getMusic() async {
-    final pickedFile = await FilePicker.pickFiles(
+    final pickedFile = await FilePicker.platform.pickFiles(
       type: FileType.audio,
       allowMultiple: false,
     );

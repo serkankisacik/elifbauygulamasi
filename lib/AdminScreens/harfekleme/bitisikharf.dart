@@ -350,7 +350,7 @@ class _BitisikHarfState extends State<BitisikHarf> {
   }
 
   Future getMusic() async {
-    final pickedFile = await FilePicker.pickFiles(
+    final pickedFile = await FilePicker.platform.pickFiles(
       type: FileType.audio,
       allowMultiple: false,
     );

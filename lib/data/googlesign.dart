@@ -1,18 +1,11 @@
 import 'package:google_sign_in/google_sign_in.dart';
 
+/// Google Sign-In işlemlerini saran yardımcı sınıf.
+/// google_sign_in ^6.x API'si kullanılır.
 class GoogleSignInApi {
-  static final _googleSignIn = GoogleSignIn.instance;
+  static final _googleSignIn = GoogleSignIn();
 
-  static Future<GoogleSignInAccount?> login() async {
-    try {
-      await _googleSignIn.initialize();
-    } catch (_) {}
-    try {
-      return await _googleSignIn.authenticate();
-    } catch (_) {
-      return null;
-    }
-  }
+  static Future<GoogleSignInAccount?> login() => _googleSignIn.signIn();
 
-  static Future logout() => _googleSignIn.disconnect();
+  static Future<void> logout() => _googleSignIn.disconnect();
 }

@@ -741,7 +741,7 @@ class _UstunPageState extends State<UstunPage> with ValidationMixin {
   }
 
   void getMusicc() async {
-    final pickedFile = await FilePicker.pickFiles(
+    final pickedFile = await FilePicker.platform.pickFiles(
       type: FileType.audio,
       allowMultiple: false,
     );
@@ -751,7 +751,7 @@ class _UstunPageState extends State<UstunPage> with ValidationMixin {
   }
 
   void getMusic() async {
-    final pickedFile = await FilePicker.pickFiles(
+    final pickedFile = await FilePicker.platform.pickFiles(
       type: FileType.audio,
       allowMultiple: false,
     );

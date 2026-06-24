@@ -348,7 +348,7 @@ class _HarfYazilisEkleState extends State<HarfYazilisEkle>
   }
 
   Future getMusic() async {
-    final pickedFile = await FilePicker.pickFiles(
+    final pickedFile = await FilePicker.platform.pickFiles(
       type: FileType.audio,
       allowMultiple: false,
     );
